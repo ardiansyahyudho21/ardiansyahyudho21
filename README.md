@@ -2,7 +2,7 @@
 
 Mahasiswa S1 Informatika di Universitas Insan Mahardika. Saat ini sedang mengembangkan [**TB SRB**](https://tb-srb.toko-bangunan-sumber-rezeki-berkah.workers.dev), sistem kasir dan manajemen stok untuk Toko Bangunan Sumber Rezeki Berkah.
 
-[![Tampilan TB SRB di HP](tb-srb.jpg)](https://tb-srb.toko-bangunan-sumber-rezeki-berkah.workers.dev)
+[![Tampilan TB SRB di HP](banner-tb-srb.jpg)](https://tb-srb.toko-bangunan-sumber-rezeki-berkah.workers.dev)
 
 **Tech Stack:**
 
